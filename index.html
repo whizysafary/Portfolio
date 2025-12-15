@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <!-- Meta description (descrição que aparece nos resultados de busca - mantenha entre 140-160 caracteres) -->
+    <meta name="description" content="Portfólio de Whizy Safary, desenvolvedor web frontend. Projetos em React, JavaScript, HTML, CSS e soluções completas. Contrate um dev experiente para seu projeto!">
+
+    <!-- Autor (opcional, mas bom para credibilidade) -->
+    <meta name="author" content="Whizy Safary">
+  
+  <!-- Palavras-chave sugeridas (se quiser usar, mas não é essencial para SEO moderno) -->
+    <meta name="keywords" content="desenvolvedor frontend, desenvolvedor fullstack, Whizy Safary, React, JavaScript, HTML, CSS, Node.js, portfólio dev, freelancer web"> 
+    
+    <title>Whizy Safary - Desenvolvedor Web Frontend</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome para ícones -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#home">
+                <span class="brand-icon">WS</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container-fluid h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <div class="hero-text">
+                        <h1 class="display-3 fw-bold mb-3">
+                            <span class="text-primary">Olá,</span> eu sou<br>
+                            <span class="gradient-text">Whizy Safary</span>
+                        </h1>
+                        <p class="lead text-muted mb-4">
+                            Desenvolvedor Web Frontend apaixonado por criar experiências digitais incríveis e interfaces modernas.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projetos" class="btn btn-primary btn-lg me-3 btn-hover">
+                                Ver Meus Projetos
+                            </a>
+                            <a href="#contato" class="btn btn-outline-primary btn-lg btn-hover">
+                                Entrar em Contato
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 hero-image">
+                    <div class="floating-card">
+                        <div class="card-content">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Sobre Mim</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-image">
+                        <div class="image-wrapper">
+                            <div class="image-placeholder">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h3 class="mb-3">Desenvolvedor Web Frontend Criativo</h3>
+                        <p class="text-muted mb-4">
+                            Com mais de 3 anos de experiência, especializo-me em criar interfaces web responsivas e intuitivas. 
+                            Sou apaixonado por design, animações e pela experiência do utilizador.
+                        </p>
+                        
+                        <div class="skills-container">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <h5>HTML & CSS</h5>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <h5>JavaScript</h5>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <h5>React</h5>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <h5>UI/UX Design</h5>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 88%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos Section -->
+    <section id="projetos" class="projetos-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Meus Projetos</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Projeto 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="image-placeholder-project">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#projectModal1">
+                                    <i class="fas fa-eye"></i> Ver Projeto
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h4>E-commerce Platform</h4>
+                            <p class="text-muted">Plataforma de compras moderna com carrinho dinâmico e checkout seguro.</p>
+                            <div class="project-tags">
+                                <span class="badge bg-primary">React</span>
+                                <span class="badge bg-success">Bootstrap</span>
+                                <span class="badge bg-info">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="image-placeholder-project">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#projectModal2">
+                                    <i class="fas fa-eye"></i> Ver Projeto
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h4>Task Management App</h4>
+                            <p class="text-muted">Aplicação de gestão de tarefas com drag-and-drop e sincronização em tempo real.</p>
+                            <div class="project-tags">
+                                <span class="badge bg-primary">Vue.js</span>
+                                <span class="badge bg-warning">CSS3</span>
+                                <span class="badge bg-danger">Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="image-placeholder-project">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#projectModal3">
+                                    <i class="fas fa-eye"></i> Ver Projeto
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h4>Analytics Dashboard</h4>
+                            <p class="text-muted">Dashboard interativo com gráficos em tempo real e análise de dados avançada.</p>
+                            <div class="project-tags">
+                                <span class="badge bg-primary">React</span>
+                                <span class="badge bg-info">Chart.js</span>
+                                <span class="badge bg-secondary">API REST</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="image-placeholder-project">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#projectModal4">
+                                    <i class="fas fa-eye"></i> Ver Projeto
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h4>Movie Streaming App</h4>
+                            <p class="text-muted">Plataforma de streaming com recomendações personalizadas e interface intuitiva.</p>
+                            <div class="project-tags">
+                                <span class="badge bg-primary">React</span>
+                                <span class="badge bg-success">TMDB API</span>
+                                <span class="badge bg-warning">Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="image-placeholder-project">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#projectModal5">
+                                    <i class="fas fa-eye"></i> Ver Projeto
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h4>Recipe Finder</h4>
+                            <p class="text-muted">Aplicação para descobrir receitas com filtros avançados e lista de compras integrada.</p>
+                            <div class="project-tags">
+                                <span class="badge bg-primary">HTML/CSS</span>
+                                <span class="badge bg-info">JavaScript</span>
+                                <span class="badge bg-success">API Integration</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="image-placeholder-project">
+                                <i class="fas fa-music"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#projectModal6">
+                                    <i class="fas fa-eye"></i> Ver Projeto
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h4>Music Player</h4>
+                            <p class="text-muted">Reprodutor de música com playlist personalizada e visualizador de áudio dinâmico.</p>
+                            <div class="project-tags">
+                                <span class="badge bg-primary">JavaScript</span>
+                                <span class="badge bg-warning">Web Audio API</span>
+                                <span class="badge bg-info">CSS Animations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Entre em Contato</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-container">
+                        <div class="row mb-5">
+                            <div class="col-md-4 text-center mb-4 mb-md-0">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <h5>Email</h5>
+                                    <p><a href="mailto: whizysafary@gmail.com">whizysafary@gmail.com</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-4 text-center mb-4 mb-md-0">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <h5>Telefone</h5>
+                                    <p><a href="https://wa.me/947874644">+244 947874644</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-4 text-center">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <h5>Localização</h5>
+                                    <p>Luanda, Angola</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <hr class="my-5">
+                        
+                        <div class="social-links text-center">
+                            <h5 class="mb-4">Siga-me nas Redes Sociais</h5>
+                            <div class="social-icons">
+                                <a href="https://github.com/whizysafary" target="_blank" class="social-icon" title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                <a href="https://www.instagram.com/whizysafary7" target="_blank" class="social-icon" title="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://www.facebook.com/whizysafary7" target="_blank" class="social-icon" title="facebook">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0"></div>
+                    <p class="mb-0">&copy; 2025 Whizy Safary. All right reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals para Projetos -->
+    <!-- Modal 1 -->
+    <div class="modal fade" id="projectModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">E-commerce Platform</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-modal-image mb-3">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <p>Plataforma de compras completa com funcionalidades avançadas incluindo carrinho dinâmico, sistema de pagamento seguro e painel de administração.</p>
+                    <h6>Tecnologias Utilizadas:</h6>
+                    <p>React, Bootstrap, JavaScript, Stripe API, Node.js</p>
+                    <h6>Funcionalidades:</h6>
+                    <ul>
+                        <li>Catálogo de produtos com filtros</li>
+                        <li>Carrinho de compras persistente</li>
+                        <li>Sistema de pagamento integrado</li>
+                        <li>Painel de utilizador</li>
+                        <li>Responsive design</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-primary">Visitar Projeto</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal fade" id="projectModal2" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Task Management App</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-modal-image mb-3">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <p>Aplicação intuitiva para gestão de tarefas com suporte a drag-and-drop, categorias personalizadas e sincronização em tempo real.</p>
+                    <h6>Tecnologias Utilizadas:</h6>
+                    <p>Vue.js, CSS3, Firebase, JavaScript</p>
+                    <h6>Funcionalidades:</h6>
+                    <ul>
+                        <li>Criar, editar e eliminar tarefas</li>
+                        <li>Drag-and-drop entre categorias</li>
+                        <li>Sincronização em tempo real</li>
+                        <li>Notificações de prazos</li>
+                        <li>Temas personalizáveis</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-primary">Visitar Projeto</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal fade" id="projectModal3" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Analytics Dashboard</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-modal-image mb-3">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <p>Dashboard interativo com visualização de dados em tempo real, gráficos avançados e análise de métricas de negócio.</p>
+                    <h6>Tecnologias Utilizadas:</h6>
+                    <p>React, Chart.js, API REST, D3.js</p>
+                    <h6>Funcionalidades:</h6>
+                    <ul>
+                        <li>Gráficos em tempo real</li>
+                        <li>Filtros avançados de dados</li>
+                        <li>Exportação de relatórios</li>
+                        <li>Análise comparativa</li>
+                        <li>Customização de widgets</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-primary">Visitar Projeto</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div class="modal fade" id="projectModal4" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Movie Streaming App</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-modal-image mb-3">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <p>Plataforma de streaming de filmes com recomendações personalizadas, watchlist e interface moderna e responsiva.</p>
+                    <h6>Tecnologias Utilizadas:</h6>
+                    <p>React, TMDB API, Bootstrap, JavaScript</p>
+                    <h6>Funcionalidades:</h6>
+                    <ul>
+                        <li>Catálogo de filmes atualizado</li>
+                        <li>Recomendações personalizadas</li>
+                        <li>Watchlist pessoal</li>
+                        <li>Avaliações e comentários</li>
+                        <li>Pesquisa avançada</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-primary">Visitar Projeto</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5 -->
+    <div class="modal fade" id="projectModal5" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Recipe Finder</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-modal-image mb-3">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <p>Aplicação para descobrir receitas com filtros avançados, lista de compras integrada e instruções passo a passo.</p>
+                    <h6>Tecnologias Utilizadas:</h6>
+                    <p>HTML5, CSS3, JavaScript, Spoonacular API</p>
+                    <h6>Funcionalidades:</h6>
+                    <ul>
+                        <li>Pesquisa por ingredientes</li>
+                        <li>Filtros por tipo de dieta</li>
+                        <li>Lista de compras automática</li>
+                        <li>Informações nutricionais</li>
+                        <li>Receitas favoritas</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-primary">Visitar Projeto</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6 -->
+    <div class="modal fade" id="projectModal6" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Music Player</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-modal-image mb-3">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <p>Reprodutor de música com playlist personalizada, visualizador de áudio dinâmico e controles intuitivos.</p>
+                    <h6>Tecnologias Utilizadas:</h6>
+                    <p>JavaScript, Web Audio API, CSS3 Animations</p>
+                    <h6>Funcionalidades:</h6>
+                    <ul>
+                        <li>Reprodução de áudio</li>
+                        <li>Playlist personalizada</li>
+                        <li>Visualizador de áudio dinâmico</li>
+                        <li>Controle de volume</li>
+                        <li>Modo shuffle e repeat</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-primary">Visitar Projeto</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript Personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>
